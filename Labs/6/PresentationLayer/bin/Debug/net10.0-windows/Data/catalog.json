@@ -121,5 +121,14 @@
     "sugarGrams": 17.5,
     "caloriesPer100G": 330,
     "color": "коричневый"
+  },
+  {
+    "type": "ChocolateCandy",
+    "name": "Жареные гвозди",
+    "weightGrams": 1000,
+    "sugarGrams": 1.5,
+    "caloriesPer100G": 20,
+    "cocoaPercent": 1,
+    "filling": "Сталь"
   }
 ]
