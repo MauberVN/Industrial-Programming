@@ -106,4 +106,4 @@ E:\University\Industrial-Programming\Labs\7\1\1\obj\Debug\net10.0\1.pdb
 E:\University\Industrial-Programming\Labs\7\1\1\obj\Debug\net10.0\1.genruntimeconfig.cache
 E:\University\Industrial-Programming\Labs\7\1\1\obj\Debug\net10.0\ref\1.dll
 E:\University\Industrial-Programming\Labs\7\1\1\obj\Debug\net10.0\compressed\aer0be8zxp-{0}-qg9w1ai1zh-qg9w1ai1zh.gz
-E:\University\Industrial-Programming\Labs\7\1\1\obj\Debug\net10.0\compressed\0gi8hsp3g3-{0}-dpiheyf67n-dpiheyf67n.gz
+E:\University\Industrial-Programming\Labs\7\1\1\obj\Debug\net10.0\compressed\0gi8hsp3g3-{0}-6xumclc0p9-6xumclc0p9.gz
