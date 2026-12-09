@@ -1,0 +1,13 @@
+E:\University\Industrial-Programming\Labs\7\4\4.DAL\bin\Debug\net10.0\4.DAL.deps.json
+E:\University\Industrial-Programming\Labs\7\4\4.DAL\bin\Debug\net10.0\4.DAL.dll
+E:\University\Industrial-Programming\Labs\7\4\4.DAL\bin\Debug\net10.0\4.DAL.pdb
+E:\University\Industrial-Programming\Labs\7\4\4.DAL\obj\Debug\net10.0\4.DAL.csproj.AssemblyReference.cache
+E:\University\Industrial-Programming\Labs\7\4\4.DAL\obj\Debug\net10.0\4.DAL.GeneratedMSBuildEditorConfig.editorconfig
+E:\University\Industrial-Programming\Labs\7\4\4.DAL\obj\Debug\net10.0\4.DAL.AssemblyInfoInputs.cache
+E:\University\Industrial-Programming\Labs\7\4\4.DAL\obj\Debug\net10.0\4.DAL.AssemblyInfo.cs
+E:\University\Industrial-Programming\Labs\7\4\4.DAL\obj\Debug\net10.0\4.DAL.csproj.CoreCompileInputs.cache
+E:\University\Industrial-Programming\Labs\7\4\4.DAL\obj\Debug\net10.0\4.DAL.sourcelink.json
+E:\University\Industrial-Programming\Labs\7\4\4.DAL\obj\Debug\net10.0\4.DAL.dll
+E:\University\Industrial-Programming\Labs\7\4\4.DAL\obj\Debug\net10.0\refint\4.DAL.dll
+E:\University\Industrial-Programming\Labs\7\4\4.DAL\obj\Debug\net10.0\4.DAL.pdb
+E:\University\Industrial-Programming\Labs\7\4\4.DAL\obj\Debug\net10.0\ref\4.DAL.dll
