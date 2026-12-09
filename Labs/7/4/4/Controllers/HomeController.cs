@@ -26,7 +26,7 @@ public class HomeController : Controller
     // GET
     public IActionResult Index()
     {
-        ViewData["Text"] = "Лабораторная работа №3";
+        ViewData["Text"] = "Лабораторная работа №4";
         ViewData["Lst"] = new SelectList(_listDemo, "ListItemValue", "ListItemText");
         return View();
     }
