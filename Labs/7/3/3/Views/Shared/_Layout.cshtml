@@ -18,9 +18,7 @@
         <!-- меню сайта -->
         <a class="navbar-brand" asp-controller="Home" asp-action="Index"><span class="badge badge-secondary">2025-883</span></a>
         <div class="navbar-nav">
-          <a class="nav-item nav-link active" asp-controller="Home" asp-action="Index">Лб 2</a>
-          <a class="nav-item nav-link" asp-controller="Product" asp-action="Index">Каталог</a>
-          <a class="nav-item nav-link" asp-area="Admin" asp-page="/Index">Администрирование</a>
+          @await Component.InvokeAsync("Menu")
         </div>
         <!-- меню сайта - конец -->
 
