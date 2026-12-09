@@ -1,5 +1,6 @@
 using _4.DAL.Data;
 using _4.DAL.Entities;
+using _4.Services;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
@@ -45,6 +46,15 @@ app.UseRouting();
 app.UseAuthorization();
 
 app.MapStaticAssets();
+
+using (var scope = app.Services.CreateScope())
+{
+    var sp = scope.ServiceProvider;
+    await DbInitializer.Seed(
+        sp.GetRequiredService<ApplicationDbContext>(),
+        sp.GetRequiredService<UserManager<ApplicationUser>>(),
+        sp.GetRequiredService<RoleManager<IdentityRole>>());
+}
 
 app.MapControllerRoute(
         name: "default",
