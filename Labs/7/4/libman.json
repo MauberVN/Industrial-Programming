@@ -1,0 +1,14 @@
+{
+  "version": "3.0",
+  "defaultProvider": "cdnjs",
+  "libraries": [
+    {
+      "library": "font-awesome@5.15.4",
+      "destination": "E:/University/Industrial-Programming/Labs/7/4/4/wwwroot/lib/font-awesome"
+    },
+    {
+      "library": "twitter-bootstrap@4.3.1",
+      "destination": "E:/University/Industrial-Programming/Labs/7/4/4/wwwroot/lib/bootstrap/dist"
+    }
+  ]
+}
