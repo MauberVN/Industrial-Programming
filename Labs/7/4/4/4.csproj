@@ -7,4 +7,8 @@
         <RootNamespace>_4</RootNamespace>
     </PropertyGroup>
 
+    <ItemGroup>
+        <ProjectReference Include="..\4.DAL\4.DAL.csproj" />
+    </ItemGroup>
+
 </Project>
